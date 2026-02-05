@@ -1,0 +1,22 @@
+<p>day3 works!</p>
+
+<hr>
+<hr>
+
+<h3>Interpolation</h3>
+
+<h1>{{msg}}</h1>
+
+<hr>
+<hr>
+<h3>Property Binding</h3>
+
+<input type="text" [value]="msg">
+<input [type]="t" [value]="msg">
+<input [type]="type" [value]="msg">
+
+<hr>
+<hr>
+<h3>Event Binding</h3>
+<input type="text" #fname>
+<button (click)="display(fname.value)">click</button>

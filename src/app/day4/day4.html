@@ -1,0 +1,80 @@
+<p>day4 works!</p>
+<h3>TWO WAY DATA BINDING   Binding </h3> 
+<br>
+<h5>mthd1</h5>
+
+<h2>{{changetext}}</h2>
+
+<input type="text" [value]="changetext" (input)="changetext=$event.target.value">
+
+<br>
+ <br>
+<h5>mthd2</h5>
+
+<h2>{{newtext}}</h2>
+
+<input type="text" [(ngModel)]="newtext" name="newtext">
+
+<br>
+<br>
+
+<h1>control statements</h1>
+<h4>1. IF</h4>
+
+@if(time < 12 )
+{
+ <p> GOOD MRNG </p>
+
+}
+@else if(time >=12 && time < 17 )
+{
+ <p> GOOD Afternoon </p>
+
+}
+
+@else
+{
+    <p>GOOD Evening</p>
+}
+
+
+<br>
+<br>
+<h2>For </h2>
+<br>
+
+<ol>
+    @for ( p of places ;track $index)
+    {
+        <li>{{p}}</li>
+    }
+</ol>
+<br>
+<br>
+<Table>
+    <thead>
+        <tr>
+            <th> index</th>
+            <th> Student name</th>
+            <th> Age </th>
+            <th> Grade</th>
+            <th>Even</th>
+            <th>Odd</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for ( s  of students ; track s.id )
+        {
+         <tr>
+            <td>{{ $index+1 }} </td>
+            <td>{{ s.name }} </td>
+            <td>{{ s.age }} </td>
+            <td>{{ s.grade }} </td>
+
+
+         </tr>
+        }
+    </tbody>
+</Table>
+<br>
+<br>
