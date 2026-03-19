@@ -5,8 +5,8 @@ import { Pipe, PipeTransform } from '@angular/core';
 })
 export class SamplepipePipe implements PipeTransform {
 
-  transform(value: unknown, ...args: unknown[]): unknown {
-    return "Hello "+ 
+  transform(value: string,name?:string): string {
+    return "Hello "+name+", welcome to "+value;
   }
 
 }

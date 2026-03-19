@@ -1,6 +1,6 @@
 <p>day5 works!</p>
 
-<h2>Switch</h2>
+<h1>Switch</h1>
 
 
 @switch(day)
@@ -37,13 +37,13 @@
 <hr><hr>
 
 <h2>Employee details</h2>
-<p>Name: {{ employee.name }}</p>
-<p>Name: {{ employee.dob }}</p>
-<p>Name: {{ employee.salary }}</p>
+<p>Name: {{ employees.name }}</p>
+<p>DOB: {{ employee.dob }}</p>
+<p>Salary: {{ employee.salary }}</p>
 
 <hr><hr>
 
-<h3> {{ employee|json }}</h3>
+<h3> {{ employees|json }}</h3>
 
 <hr><hr>
 
@@ -83,11 +83,12 @@
 <h3> {{ employee.dob |date:'dd-MM-yyyy' }}</h3>
 
 <hr><hr>
-<!-- chaining ipipe -->
-<h3> {{ employee.dob |date:'MMM'|uppercase }}</h3>  
+<!-- chaining pipe -->
+<h3> {{ employee.dob |date:'MMM'|uppercase }}</h3> 
+<hr><hr>
 
-
-
+<!-- <h4>ppppppppppppppppppppppppppp</h4> -->
+<h4> {{ employee.name|samplepipe:"rojin" }}</h4>  
 
 
 
